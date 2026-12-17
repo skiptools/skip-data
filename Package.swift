@@ -9,9 +9,9 @@ let package = Package(
         .library(name: "SkipData", targets: ["SkipData"]),
     ],
     dependencies: [
-        .package(url: "https://source.skip.tools/skip.git", from: "1.0.0"),
-        .package(url: "https://source.skip.tools/skip-model.git", from: "1.0.0"),
-        .package(url: "https://source.skip.tools/skip-sql.git", from: "0.6.0"),
+        .package(url: "https://github.com/skiptools/skip.git", from: "1.0.0"),
+        .package(url: "https://github.com/skiptools/skip-model.git", from: "1.0.0"),
+        .package(url: "https://github.com/skiptools/skip-sql.git", from: "0.6.0"),
     ],
     targets: [
     .target(name: "SkipData", dependencies: [.product(name: "SkipSQL", package: "skip-sql"), .product(name: "SkipModel", package: "skip-model")], plugins: [.plugin(name: "skipstone", package: "skip")]),
